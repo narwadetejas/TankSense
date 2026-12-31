@@ -1,0 +1,9 @@
+zone_id,seed,has_leak,size_class,leak_node,leak_start_day,leak_size_ref_lps,true_extra_loss_l_per_day,n_sensors,noise_multiplier,missing_frac
+TEST_N_000,110000,False,none,-1,-1,0.0,0.0,5,1.0,0.0
+TEST_N_001,110001,False,none,-1,-1,0.0,0.0,7,1.0,0.0
+TEST_S_000,110100,True,small,15,18,0.4,11526.2,5,1.0,0.0
+TEST_M_001,110101,True,medium,4,18,0.9,23120.74,7,1.0,0.0
+TEST_L_002,110102,True,large,10,18,1.8,53700.65,7,1.0,0.0
+TEST_M_004,110104,True,medium,6,18,0.9,24841.99,6,1.0,0.0
+TEST_L_005,110105,True,large,4,18,1.8,48797.71,7,1.0,0.0
+TEST_L_008,110108,True,large,23,18,1.8,49596.65,6,1.0,0.0

@@ -1,0 +1,70 @@
+{
+  "n_val_leak": 30,
+  "n_val_free": 30,
+  "target_far": 0.05,
+  "mnf_thr_5pct_far": 4.5209,
+  "mnf_thr_1pct_far": 5.9435,
+  "mnf_val_recall_at_5pct_far": 0.3667,
+  "mnf_val_far_at_5pct": 0.0333,
+  "mnf_val_recall_at_1pct_far": 0.1333,
+  "variants": [
+    {
+      "variant": "floor_zscore",
+      "label": "TankSense v1 (Floor C_hat + 3d z-score)",
+      "thr_5pct_far": 4.456,
+      "val_recall_at_5pct_far": 0.3,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 5.7127,
+      "val_recall_at_1pct_far": 0.2
+    },
+    {
+      "variant": "floor_cusum",
+      "label": "TankSense v1 (Floor C_hat + CUSUM)",
+      "thr_5pct_far": 25.0043,
+      "val_recall_at_5pct_far": 0.4333,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 31.8129,
+      "val_recall_at_1pct_far": 0.3
+    },
+    {
+      "variant": "variant_a_reg_cusum",
+      "label": "Variant A (Pressure-Flow Reg + CUSUM)",
+      "thr_5pct_far": 30.5681,
+      "val_recall_at_5pct_far": 0.4667,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 31.058,
+      "val_recall_at_1pct_far": 0.4667
+    },
+    {
+      "variant": "variant_b_resid_cusum",
+      "label": "Variant B (Ridge Residual + CUSUM)",
+      "thr_5pct_far": 8.109,
+      "val_recall_at_5pct_far": 0.7,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 10.1062,
+      "val_recall_at_1pct_far": 0.6667
+    },
+    {
+      "variant": "variant_c_combined_cusum",
+      "label": "Variant C (Combined A+B+Floor + CUSUM)",
+      "thr_5pct_far": 32.2911,
+      "val_recall_at_5pct_far": 0.4667,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 39.4426,
+      "val_recall_at_1pct_far": 0.4
+    },
+    {
+      "variant": "variant_d_multisensor_cusum",
+      "label": "Variant D (Multi-Sensor Evidence + CUSUM)",
+      "thr_5pct_far": 18.8454,
+      "val_recall_at_5pct_far": 0.6667,
+      "val_far_at_5pct": 0.0333,
+      "thr_1pct_far": 20.04,
+      "val_recall_at_1pct_far": 0.6667
+    }
+  ],
+  "selected_variant": "variant_b_resid_cusum",
+  "selected_label": "Variant B (Ridge Residual + CUSUM)",
+  "selected_thr_5pct_far": 8.109,
+  "selected_thr_1pct_far": 10.1062
+}

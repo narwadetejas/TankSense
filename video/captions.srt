@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:19,600
+Hello everyone, we're Team Voids, and this is TankSense, our Round 2 prototype for Incursion 2027, problem statement SC-3. In most Indian cities, water comes only for a few hours a day. That breaks the standard way utilities find hidden pipe leaks, so we built a working prototype designed specifically for intermittent supply.
+
+2
+00:00:19,600 --> 00:00:41,300
+This is our live dashboard's Executive Brief. Every number loads straight from our evaluation file, nothing is hardcoded. Across the top, you see TankSense's frozen test recall, 72.4% Top-3 localisation, 17.8% loss error, and why standard 2 to 4 AM night flow fails at 0 L/s.
+
+3
+00:00:41,300 --> 00:00:51,800
+Scrolling slightly shows our 3-day intermittent supply curve, flat zero outside supply hours, followed by sharp tank-filling spikes that shift every day.
+
+4
+00:00:51,800 --> 00:01:16,900
+The whole solution runs in three clean steps. First, slice each supply window, skip the tank-filling surge, and detect sustained shifts with a pressure-normalised residual model and CUSUM alarm. Second, match sensor pressure drops to a hydraulic sensitivity matrix to rank the top three nodes. Third, estimate litres lost per day and rank repair crews by impact.
+
+5
+00:01:16,900 --> 00:01:31,200
+Now let's open Page 1, Zone Overview, on showcase zone TEST_M_004, where a hidden medium leak starts on day 18. The shaded teal bands mark morning and evening supply windows.
+
+6
+00:01:31,200 --> 00:01:44,800
+Watch right here, I've flipped on the 2 to 4 AM night-flow toggle live on screen. Every yellow marker sits flat on 0 L/s. Because supply is shut at night, conventional night flow literally sees nothing.
+
+7
+00:01:44,800 --> 00:02:03,300
+Scroll down and the head-to-head comparison is unmistakable. On the left, TankSense builds up evidence and crosses the frozen 5% false-alarm threshold to raise an alert. On the right, the conventional MNF baseline stays flat below its threshold and misses the leak completely.
+
+8
+00:02:03,300 --> 00:02:14,200
+Right underneath, our daily pressure-normalised leak index C-hat stays steady through day 15, then steps up after day 18 once the leak begins.
+
+9
+00:02:14,200 --> 00:02:36,200
+Next is Page 2, Alert Detail, where we locate the leak. That's our interactive 25-node pipe map shaded by sensitivity confidence, with yellow diamonds marking pressure sensors. On the right, TankSense explains the alert in plain English, lists the top three candidate nodes, and adds a bonus PRV pressure-trimming tip.
+
+10
+00:02:36,200 --> 00:02:47,400
+Now watch, I just turned on Reveal Ground Truth live. The red ring pops right onto the actual leaking pipe node, landing directly inside our top three prediction cluster.
+
+11
+00:02:47,400 --> 00:03:04,600
+Scrolling further shows how we dodge tank-filling false alarms. Inside the supply window, we skip the noisy first 30% surge in gray and isolate the calmest 30-minute floor in teal, along with its saturation flatness score and the sensor residual table right below.
+
+12
+00:03:04,600 --> 00:03:21,800
+Page 3 is made for city maintenance planners. Every flagged zone is ranked from biggest daily water loss down to smallest, with 90% confidence whiskers and urgency colors, crimson for immediate action, gold for 48-hour priority, teal to monitor.
+
+13
+00:03:21,800 --> 00:03:33,300
+Planners can search any zone, filter by priority tier, check backup nodes and bonus PRV savings, and export the full dispatch queue to CSV in one click.
+
+14
+00:03:33,300 --> 00:03:58,200
+Finally, Page 4 is the judges' evaluation page, tested on 100 leak and 100 leak-free unseen zones with thresholds frozen on a separate validation set. TankSense lifts 10-day recall from 25.0% to 36.0%, any-day recall from 30.0% to 58.0% including 97% of large leaks, and Top-3 localisation from 56.7% to 72.4%, with 17.8% median loss error.
+
+15
+00:03:58,200 --> 00:04:07,800
+Scrolling down brings up our live sensor-noise and missing-data sensitivity sliders, testing robustness all the way up to 3x noise and 20% dropped telemetry.
+
+16
+00:04:07,800 --> 00:04:20,000
+At the bottom is the complete validation variant audit proving zero test-set tuning, plus an honest note about small 0.4 L/s leaks and the equal-FAR ROC gap.
+
+17
+00:04:20,000 --> 00:04:25,950
+All 14 unit tests pass, our code is lint-clean, and the organiser CSV adapter is ready for official data. TankSense, by Team Voids.

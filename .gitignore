@@ -1,0 +1,36 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Large locally generated simulation splits (compact 8-zone data/demo/ is committed for live demo)
+data/sim/
+
+# Local planning notes and one-off video build scripts (kept locally, not uploaded)
+TankSense_PRD.md
+SUBMISSION.md
+scripts/generate_video.py
+scripts/record_demo_video.py
+scripts/build_from_single_audio.py
+scripts/render_my_voice_video.py
+video/script.md
+video/shotlist.md
+video/my_voice.*
+video/_build/
+video/_build_live/
+video/_build_synced/
+video/_build_myvoice/
+video/_preview/
+video/_shots/
+video/_qa/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,67 @@
+rank,zone_id,priority_node,backup_nodes,confidence,loss_l_per_day,loss_low_l_per_day,loss_high_l_per_day,alert_day,days_since_alert,prv_savings_lpd,recommended_action,true_size_class
+1,TEST_M_016,N6,"N1, N9",0.1384,80015.0,68012.0,92017.0,40,0,18523.0,Immediate acoustic survey & valve isolation,medium
+2,TEST_L_038,N13,"N15, N17",0.0795,70310.0,37079.0,97958.0,38,2,16277.0,Immediate acoustic survey & valve isolation,large
+3,TEST_L_056,N2,"N7, N4",0.0796,65478.0,51689.0,85250.0,21,19,15158.0,Immediate acoustic survey & valve isolation,large
+4,TEST_L_020,N10,"N11, N17",0.0898,65128.0,37268.0,77565.0,25,15,15077.0,Immediate acoustic survey & valve isolation,large
+5,TEST_L_032,N2,"N9, N14",0.058,63385.0,47878.0,95171.0,23,17,14673.0,Immediate acoustic survey & valve isolation,large
+6,TEST_L_047,N1,"N3, N15",0.1154,63181.0,21162.0,68318.0,20,20,14626.0,Immediate acoustic survey & valve isolation,large
+7,TEST_L_083,N18,"N21, N7",0.0853,63166.0,58186.0,86960.0,20,20,14623.0,Immediate acoustic survey & valve isolation,large
+8,TEST_L_080,N4,"N6, N13",0.0726,61343.0,49224.0,103778.0,27,13,14201.0,Immediate acoustic survey & valve isolation,large
+9,TEST_L_077,N17,"N13, N16",0.1157,59760.0,51898.0,84130.0,25,15,13834.0,Immediate acoustic survey & valve isolation,large
+10,TEST_L_017,N7,"N23, N6",0.0542,59543.0,42593.0,93780.0,30,10,13784.0,Immediate acoustic survey & valve isolation,large
+11,TEST_L_041,N5,"N10, N16",0.0419,58833.0,43969.0,62945.0,27,13,13620.0,Immediate acoustic survey & valve isolation,large
+12,TEST_L_044,N2,"N4, N7",0.1154,56068.0,42717.0,66313.0,28,12,12979.0,Immediate acoustic survey & valve isolation,large
+13,TEST_L_092,N3,"N22, N6",0.072,55024.0,48203.0,99166.0,23,17,12738.0,Immediate acoustic survey & valve isolation,large
+14,TEST_L_014,N3,"N12, N16",0.086,54847.0,31532.0,63245.0,21,19,12697.0,Immediate acoustic survey & valve isolation,large
+15,TEST_L_023,N1,"N4, N19",0.0829,54041.0,36372.0,63589.0,27,13,12510.0,Immediate acoustic survey & valve isolation,large
+16,TEST_L_068,N13,"N19, N23",0.0687,53550.0,50156.0,86044.0,22,18,12397.0,Immediate acoustic survey & valve isolation,large
+17,TEST_L_005,N1,"N4, N22",0.0652,52987.0,51137.0,81010.0,25,15,12266.0,Immediate acoustic survey & valve isolation,large
+18,TEST_L_029,N1,"N21, N22",0.103,52084.0,40427.0,68886.0,19,21,12057.0,Immediate acoustic survey & valve isolation,large
+19,TEST_L_059,N5,"N18, N23",0.1155,50865.0,33260.0,59991.0,27,13,11775.0,Immediate acoustic survey & valve isolation,large
+20,TEST_L_008,N1,"N2, N3",0.0417,50410.0,0.0,66629.0,35,5,11670.0,Immediate acoustic survey & valve isolation,large
+21,TEST_L_074,N2,"N5, N11",0.0889,50288.0,35656.0,60462.0,20,20,11641.0,Immediate acoustic survey & valve isolation,large
+22,TEST_L_098,N2,"N6, N11",0.1078,50288.0,37375.0,81302.0,34,6,11642.0,Immediate acoustic survey & valve isolation,large
+23,TEST_L_086,N1,"N4, N16",0.0973,48888.0,39978.0,57466.0,21,19,11317.0,Immediate acoustic survey & valve isolation,large
+24,TEST_L_062,N7,"N8, N12",0.0827,48683.0,38010.0,75471.0,29,11,11270.0,Immediate acoustic survey & valve isolation,large
+25,TEST_L_065,N2,"N12, N19",0.31,48427.0,38205.0,61586.0,22,18,11211.0,Immediate acoustic survey & valve isolation,large
+26,TEST_L_026,N10,"N21, N8",0.0567,47146.0,34330.0,76585.0,23,17,10914.0,Immediate acoustic survey & valve isolation,large
+27,TEST_L_095,N21,"N18, N10",0.1181,44954.0,27655.0,47497.0,34,6,10407.0,Immediate acoustic survey & valve isolation,large
+28,TEST_L_002,N10,"N1, N5",0.1037,44814.0,18233.0,57819.0,25,15,10374.0,Immediate acoustic survey & valve isolation,large
+29,TEST_L_089,N16,"N13, N7",0.1346,44570.0,39576.0,62435.0,24,16,10318.0,Immediate acoustic survey & valve isolation,large
+30,TEST_L_053,N7,"N3, N9",0.0755,44084.0,41383.0,60846.0,21,19,10205.0,Immediate acoustic survey & valve isolation,large
+31,TEST_M_004,N1,"N6, N10",0.0878,42795.0,18105.0,58897.0,38,2,9907.0,Immediate acoustic survey & valve isolation,medium
+32,TEST_L_071,N6,"N15, N17",0.0771,41316.0,12759.0,65303.0,23,17,9565.0,Immediate acoustic survey & valve isolation,large
+33,TEST_L_035,N5,"N11, N13",0.1543,40987.0,30591.0,61328.0,21,19,9488.0,Immediate acoustic survey & valve isolation,large
+34,TEST_M_064,N18,"N13, N1",0.0643,35414.0,11884.0,53545.0,34,6,8198.0,Immediate acoustic survey & valve isolation,medium
+35,TEST_M_070,N10,"N16, N24",0.4314,31214.0,4584.0,59919.0,29,11,7226.0,Immediate acoustic survey & valve isolation,medium
+36,TEST_M_049,N11,"N20, N12",0.1218,29810.0,18796.0,41486.0,21,19,6901.0,Immediate acoustic survey & valve isolation,medium
+37,TEST_L_050,N5,"N8, N6",0.0562,29791.0,0.0,80819.0,34,6,6897.0,Immediate acoustic survey & valve isolation,large
+38,TEST_M_007,N22,"N7, N14",0.1356,29664.0,26439.0,57442.0,24,16,6867.0,Immediate acoustic survey & valve isolation,medium
+39,TEST_M_082,N22,"N7, N6",0.1337,29169.0,29169.0,51089.0,19,21,6753.0,Immediate acoustic survey & valve isolation,medium
+40,TEST_M_091,N16,"N13, N20",0.1155,27148.0,18696.0,51090.0,31,9,6285.0,Immediate acoustic survey & valve isolation,medium
+41,TEST_M_058,N13,"N19, N11",0.1085,26192.0,0.0,31828.0,35,5,6063.0,Immediate acoustic survey & valve isolation,medium
+42,TEST_S_012,N5,"N11, N4",0.0588,26079.0,0.0,40162.0,30,10,6037.0,Immediate acoustic survey & valve isolation,small
+43,TEST_M_079,N18,"N22, N13",0.0667,25785.0,21249.0,40826.0,25,15,5969.0,Immediate acoustic survey & valve isolation,medium
+44,TEST_M_013,N22,"N23, N2",0.0956,25584.0,13643.0,40601.0,26,14,5923.0,Immediate acoustic survey & valve isolation,medium
+45,TEST_M_061,N11,"N14, N8",0.1033,25529.0,18943.0,34327.0,23,17,5910.0,Immediate acoustic survey & valve isolation,medium
+46,TEST_S_072,N5,"N11, N12",0.0736,25393.0,0.0,48193.0,34,6,5878.0,Immediate acoustic survey & valve isolation,small
+47,TEST_M_010,N6,"N9, N3",0.1046,24278.0,6260.0,31893.0,29,11,5620.0,Priority crew dispatch within 48 hours,medium
+48,TEST_S_024,N3,"N6, N18",0.1766,22990.0,3122.0,34493.0,33,7,5322.0,Priority crew dispatch within 48 hours,small
+49,TEST_S_003,N10,"N21, N1",0.1354,21311.0,13073.0,62406.0,25,15,4933.0,Priority crew dispatch within 48 hours,small
+50,TEST_M_073,N2,"N5, N7",0.0795,20993.0,9009.0,33319.0,19,21,4860.0,Priority crew dispatch within 48 hours,medium
+51,TEST_M_031,N16,"N17, N14",0.1564,20884.0,11714.0,49991.0,20,20,4835.0,Priority crew dispatch within 48 hours,medium
+52,TEST_M_040,N7,"N9, N17",0.0643,20162.0,8809.0,36025.0,35,5,4668.0,Priority crew dispatch within 48 hours,medium
+53,TEST_S_030,N4,"N7, N15",0.0825,18440.0,0.0,44952.0,39,1,4269.0,Priority crew dispatch within 48 hours,small
+54,TEST_M_046,N1,"N4, N5",0.0759,18245.0,0.0,36794.0,28,12,4224.0,Priority crew dispatch within 48 hours,medium
+55,TEST_N_045,N2,"N19, N3",0.0705,17966.0,15271.0,20661.0,40,0,4159.0,Priority crew dispatch within 48 hours,none
+56,TEST_M_088,N2,"N4, N6",0.0794,17652.0,552.0,31309.0,30,10,4086.0,Priority crew dispatch within 48 hours,medium
+57,TEST_S_018,N1,"N2, N3",0.0417,15874.0,12456.0,73869.0,34,6,3675.0,Priority crew dispatch within 48 hours,small
+58,TEST_N_098,N7,"N8, N18",0.0869,10423.0,3679.0,51432.0,26,14,2413.0,Priority crew dispatch within 48 hours,none
+59,TEST_S_075,N1,"N5, N23",0.1033,8405.0,0.0,30001.0,23,17,1946.0,Schedule targeted step-test & sounding,small
+60,TEST_N_040,N6,"N9, N3",0.0809,6246.0,0.0,92056.0,29,11,1446.0,Schedule targeted step-test & sounding,none
+61,TEST_N_020,N7,"N9, N22",0.0793,5718.0,0.0,13314.0,31,9,1324.0,Schedule targeted step-test & sounding,none
+62,TEST_N_032,N11,"N16, N4",0.0686,4945.0,0.0,30463.0,34,6,1145.0,Schedule targeted step-test & sounding,none
+63,TEST_N_053,N8,"N21, N24",0.0973,4218.0,0.0,11608.0,29,11,977.0,Schedule targeted step-test & sounding,none
+64,TEST_N_041,N1,"N20, N7",0.3568,3965.0,0.0,10394.0,37,3,918.0,Schedule targeted step-test & sounding,none
+65,TEST_N_033,N9,"N22, N7",0.0749,0.0,0.0,20977.0,20,20,0.0,Schedule targeted step-test & sounding,none
+66,TEST_M_067,N22,"N11, N16",0.0588,0.0,0.0,12773.0,37,3,0.0,Schedule targeted step-test & sounding,medium

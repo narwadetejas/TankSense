@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tanksense"
+version = "1.0.0"
+description = "Window-aware leak detection, localisation, and loss estimation for intermittent water supply networks."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Team Voids (Tejas Narwade, Bhumi Gupta, Shubham Kushwaha, Sanika Patil)" }
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests", "app", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["E501"]
