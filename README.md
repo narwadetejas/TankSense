@@ -31,7 +31,7 @@ TankSense runs a four-step pipeline on each district metered area (DMA):
 Requires Python 3.11 or newer.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/narwadetejas/TankSense.git
 cd TankSense
 pip install -r requirements.txt
 pip install -e . --no-deps
